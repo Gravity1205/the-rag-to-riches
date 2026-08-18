@@ -1,0 +1,114 @@
+[
+  {
+    "id": "q1",
+    "question": "What was Acme Corporation's total revenue in FY 2025?",
+    "expected_keywords": ["4.2", "4.20", "billion", "$4.20 B"],
+    "target_section": "Financial Performance Overview",
+    "out_of_bounds": false
+  },
+  {
+    "id": "q2",
+    "question": "What was the year-over-year revenue growth rate in 2025?",
+    "expected_keywords": ["22%", "22.1%"],
+    "target_section": "Executive Summary",
+    "out_of_bounds": false
+  },
+  {
+    "id": "q3",
+    "question": "How is data at rest encrypted in Acme's architecture?",
+    "expected_keywords": ["AES-256", "AES-256-GCM", "Hardware Security Modules", "HSMs"],
+    "target_section": "Security Protocols & Encryption Standard",
+    "out_of_bounds": false
+  },
+  {
+    "id": "q4",
+    "question": "What is the key rotation schedule for data at rest?",
+    "expected_keywords": ["90 days"],
+    "target_section": "Security Protocols & Encryption Standard",
+    "out_of_bounds": false
+  },
+  {
+    "id": "q5",
+    "question": "What TLS version is used for data in transit?",
+    "expected_keywords": ["TLS 1.3"],
+    "target_section": "Security Protocols & Encryption Standard",
+    "out_of_bounds": false
+  },
+  {
+    "id": "q6",
+    "question": "How many API requests does the platform process daily?",
+    "expected_keywords": ["45 billion", "45 B"],
+    "target_section": "Cloud Infrastructure & Security Architecture",
+    "out_of_bounds": false
+  },
+  {
+    "id": "q7",
+    "question": "What uptime SLA does the platform guarantee?",
+    "expected_keywords": ["99.99%"],
+    "target_section": "Cloud Infrastructure & Security Architecture",
+    "out_of_bounds": false
+  },
+  {
+    "id": "q8",
+    "question": "What is the annual home-office stipend for employees?",
+    "expected_keywords": ["$1,500", "1500"],
+    "target_section": "Employee Remote Work Policy",
+    "out_of_bounds": false
+  },
+  {
+    "id": "q9",
+    "question": "What is the laptop replacement cycle guideline?",
+    "expected_keywords": ["36 months"],
+    "target_section": "Equipment & Travel Allowance Guidelines",
+    "out_of_bounds": false
+  },
+  {
+    "id": "q10",
+    "question": "What is the daily maximum per diem meal allowance for business travel?",
+    "expected_keywords": ["$85", "85"],
+    "target_section": "Equipment & Travel Allowance Guidelines",
+    "out_of_bounds": false
+  },
+  {
+    "id": "q11",
+    "question": "How many data centers were migrated to Zero-Trust Network Access?",
+    "expected_keywords": ["14", "14 global data centers"],
+    "target_section": "Cloud Infrastructure & Security Architecture",
+    "out_of_bounds": false
+  },
+  {
+    "id": "q12",
+    "question": "Which new cities are targeted for data center expansion in 2026?",
+    "expected_keywords": ["Tokyo", "Singapore"],
+    "target_section": "Product Roadmap 2026",
+    "out_of_bounds": false
+  },
+  {
+    "id": "q13",
+    "question": "What was the R&D investment amount in FY 2025?",
+    "expected_keywords": ["$780 M", "$780 million", "780"],
+    "target_section": "Financial Performance Overview",
+    "out_of_bounds": false
+  },
+  {
+    "id": "q14",
+    "question": "What authentication protocol is required alongside Okta SSO?",
+    "expected_keywords": ["FIDO2", "multi-factor authentication"],
+    "target_section": "Security Protocols & Encryption Standard",
+    "out_of_bounds": false
+  },
+  {
+    "id": "q15",
+    "question": "Who is the Chief Executive Officer of Acme Corporation?",
+    "expected_keywords": ["cannot answer", "not provided"],
+    "target_section": "Out of Bounds",
+    "out_of_bounds": true
+  },
+  {
+    "id": "q16",
+    "question": "What was Acme Corporation's revenue in 2018?",
+    "expected_keywords": ["cannot answer", "not provided"],
+    "target_section": "Out of Bounds",
+    "out_of_bounds": true
+  }
+]
